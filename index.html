@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101718" />
+  <title>ASHEN FJORD — Chapter I</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101718'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='42' fill='%23d3a36a'%3E%E1%9A%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" aria-label="Ashen Fjord 3D game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">ᚨ</span><span>ASHEN FJORD</span></div>
+      <div class="chapter-tag">THE LAST BELL <i></i> CHAPTER I</div>
+      <button id="pause-button" class="icon-button" aria-label="Pause game">Ⅱ</button>
+    </header>
+    <section class="hud" id="hud" hidden>
+      <div class="status-block">
+        <div class="hero-name">EIRA <span>THE ASH-BEARER</span></div>
+        <div class="meter-row"><span class="meter-icon">✦</span><div class="meter"><b id="health-fill"></b></div><span class="meter-value" id="health-value">100</span></div>
+        <div class="meter-row stamina-row"><span class="meter-icon">⌁</span><div class="meter"><b id="stamina-fill"></b></div><span class="meter-value">STAMINA</span></div>
+      </div>
+      <div class="objective" id="objective"><small>JOURNAL <span>·</span> CHAPTER I</small><strong>Find the first rune</strong><em>Follow the trail through the pines</em></div>
+      <div class="enemy-readout" id="enemy-readout" hidden><span class="enemy-dot"></span><div><small>THE HOLLOWED</small><strong id="enemy-name">DRAUGR</strong><div class="enemy-meter"><b id="enemy-fill"></b></div></div></div>
+    </section>
+    <div id="toast" class="toast"></div>
+    <div id="interact-prompt" class="interact-prompt" hidden><kbd>E</kbd><span>INTERACT</span></div>
+    <div id="controls-hint" class="controls-hint" hidden><span>WASD</span> MOVE <i></i><span>CLICK</span> STRIKE <i></i><span>RIGHT CLICK</span> THROW <i></i><span>SPACE</span> DODGE</div>
+    <div id="dialogue" class="dialogue" hidden>
+      <div class="dialogue-rule"><span></span> A MEMORY IN THE MIST <span></span></div>
+      <div class="speaker" id="speaker">EIRA</div>
+      <p id="dialogue-copy"></p>
+      <button id="dialogue-next" class="text-button">CONTINUE <span>↗</span></button>
+    </div>
+    <section class="screen" id="title-screen">
+      <div class="title-copy">
+        <div class="eyebrow"><span></span> A NORSE FOLKLORE SAGA <span></span></div>
+        <h1>ASHEN<br><i>FJORD</i></h1>
+        <p class="subtitle">THE LAST BELL</p>
+        <p class="intro">The dead have started answering the bells.<br>Tonight, Eira will learn why.</p>
+        <button id="begin-button" class="primary-button">BEGIN CHAPTER <span>→</span></button>
+        <div class="save-note">CHAPTER I <b>·</b> THE BELL IN THE FOG <b>·</b> ~ 12 MIN</div>
+      </div>
+      <div class="title-side-note">NORTH OF THE<br>KNOWN WORLD <span>ᚠ</span></div>
+    </section>
+    <section class="screen modal-screen" id="pause-screen" hidden>
+      <div class="modal-card"><div class="eyebrow">THE WORLD HOLDS ITS BREATH</div><h2>PAUSED</h2><p>Your saga is waiting.</p><button id="resume-button" class="primary-button">RETURN TO THE FJORD <span>→</span></button><button id="restart-button" class="subtle-button">RESTART CHAPTER</button></div>
+    </section>
+    <section class="screen modal-screen" id="ending-screen" hidden>
+      <div class="modal-card ending-card"><div class="eyebrow">CHAPTER I · COMPLETE</div><h2>THE BELL<br><i>REMEMBERS</i></h2><p id="ending-copy">Far below the ice, something answers.</p><div class="ending-divider">ᚨ　ᚱ　ᚾ</div><button id="again-button" class="primary-button">PLAY CHAPTER AGAIN <span>↻</span></button></div>
+    </section>
+    <div class="letterbox" id="letterbox"><span>CHAPTER I — THE BELL IN THE FOG</span><span>0:00</span></div>
+    <div class="mobile-controls" id="mobile-controls" hidden>
+      <div class="joy" id="joy"><i></i></div><div class="mobile-actions"><button id="mobile-dodge">DODGE</button><button id="mobile-attack">STRIKE</button><button id="mobile-throw">THROW</button></div>
+    </div>
+    <div class="loading" id="loading">THE FJORD IS WAKING…</div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
