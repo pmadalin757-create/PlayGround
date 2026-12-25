@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101513" />
+  <title>ASHEN OATH — Chapter I</title>
+  <link rel="stylesheet" href="game.css" />
+</head>
+<body>
+  <main id="game-shell" aria-label="Ashen Oath campaign game">
+    <canvas id="game" aria-label="Game world"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Ashen Oath home"><span class="rune">ᚨ</span> ASHEN OATH</a>
+      <div class="chapter-tag"><span>THE NORTH REMEMBERS</span><i></i> CHAPTER I</div>
+      <button id="sound-btn" class="icon-btn" aria-label="Toggle sound" title="Sound on/off">♫</button>
+    </header>
+    <section id="hud" class="hud hidden" aria-live="polite">
+      <div class="hero-status"><div class="portrait">ᛟ</div><div class="status-bars"><span class="eyebrow">EIRA · THE ASH-BEARER</span><div class="bar health"><i id="health-fill"></i></div><div class="bar spirit"><i></i></div></div></div>
+      <div class="objective"><span class="eyebrow">CURRENT OATH</span><strong id="objective-text">Follow the ridge north</strong></div>
+      <div class="weapon-status"><span>ᚦ</span><div><b>FROSTBITE</b><small>HAND-HEWN HATCHET</small></div></div>
+    </section>
+    <section id="story-card" class="story-card hidden" aria-live="polite">
+      <div class="story-kicker">A TALE OF THE NINE WINDS</div><h1 id="story-title"></h1><p id="story-copy"></p>
+      <button id="story-continue" class="primary-btn">CONTINUE <span>→</span></button>
+    </section>
+    <section id="title-screen" class="screen title-screen">
+      <div class="title-copy"><div class="overline"><span></span> A NORSE MYTHIC ACTION ADVENTURE <span></span></div><h1>ASHEN<br/><em>OATH</em></h1><p class="title-sub">THE LAST EMBER OF A DYNASTY</p><div class="title-rule"></div><p class="title-description">A mother. A daughter. A promise carried<br/>through a land that has forgotten mercy.</p>
+        <button id="start-btn" class="primary-btn">BEGIN CHAPTER I <span>→</span></button><button id="resume-btn" class="text-btn hidden">CONTINUE JOURNEY</button>
+        <div class="title-foot">NEW GAME <b>·</b> CAMPAIGN <b>·</b> CHAPTER ONE</div>
+      </div>
+      <div class="title-mark" aria-hidden="true"><div class="sun"></div><div class="rune-stone">ᛉ</div><div class="mountain-line"></div></div>
+    </section>
+    <section id="pause-screen" class="screen pause-screen hidden"><div class="pause-box"><div class="story-kicker">CHAPTER I · THE LONG WAY HOME</div><h2>PAUSED</h2><p>THE NORTH IS WAITING.</p><button id="resume-game" class="primary-btn">RETURN TO THE JOURNEY <span>→</span></button><button id="restart-game" class="text-btn">RESTART CHAPTER</button><div class="controls-note">MOVE <b>A / D</b> &nbsp;·&nbsp; ATTACK <b>J</b> &nbsp;·&nbsp; HEAVY / THROW <b>K</b><br/>DODGE <b>SPACE</b> &nbsp;·&nbsp; INTERACT <b>E</b> &nbsp;·&nbsp; PAUSE <b>ESC</b></div></div></section>
+    <section id="end-screen" class="screen end-screen hidden"><div class="end-box"><div class="story-kicker">CHAPTER I COMPLETE</div><h2>THE ASHES<br/><em>REMEMBER</em></h2><p>The summit has seen your oath.<br/>The road ahead has answered.</p><div class="end-divider">ᛟ &nbsp; ᚨ &nbsp; ᛟ</div><button id="play-again" class="primary-btn">WALK THE ROAD AGAIN <span>↻</span></button><div class="end-credit">ASHEN OATH · THE FIRST TALE</div></div></section>
+    <div id="dialogue" class="dialogue hidden"><div class="speaker-mark">ᛟ</div><div><div id="speaker" class="speaker">EIRA</div><p id="dialogue-text"></p></div><span class="advance-hint">E / ENTER &nbsp; ↓</span></div>
+    <div id="interact-prompt" class="interact-prompt hidden"><kbd>E</kbd><span>INTERACT</span></div>
+    <div id="combat-hint" class="combat-hint hidden">J <span>QUICK STRIKE</span> &nbsp; K <span>HEAVY / THROW</span> &nbsp; SPACE <span>DODGE</span></div>
+    <div id="chapter-stamp" class="chapter-stamp hidden"><span>CHAPTER I</span><b>THE LONG WAY HOME</b><i></i></div>
+    <div id="toast" class="toast hidden"></div>
+    <div class="mobile-controls" id="mobile-controls"><button data-key="a">◀</button><button data-key="d">▶</button><button data-key="space">◌</button><button data-key="j">ᚦ</button><button data-key="k">✦</button><button data-key="e">E</button></div>
+    <footer class="bottom-hud"><span id="region-name">THE WIDOW'S WOOD</span><span class="bottom-tip">A PROMISE IS A ROAD THAT DOES NOT END</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
