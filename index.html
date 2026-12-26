@@ -14,17 +14,19 @@
     <header class="topbar">
       <a class="wordmark" href="#" aria-label="Ashen Oath home"><span class="rune">ᚨ</span> ASHEN OATH</a>
       <div class="chapter-tag"><span>THE NORTH REMEMBERS</span><i></i> CHAPTER I</div>
-      <button id="sound-btn" class="icon-btn" aria-label="Toggle sound" title="Sound on/off">♫</button>
+      <div class="top-actions"><button id="codex-btn" class="text-btn codex-open">FIELD GUIDE</button><button id="pause-btn" class="icon-btn" aria-label="Pause game" title="Pause">Ⅱ</button><button id="sound-btn" class="icon-btn" aria-label="Toggle sound" title="Sound on/off">♫</button></div>
     </header>
     <section id="hud" class="hud hidden" aria-live="polite">
       <div class="hero-status"><div class="portrait">ᛟ</div><div class="status-bars"><span class="eyebrow">EIRA · THE ASH-BEARER</span><div class="bar health"><i id="health-fill"></i></div><div class="bar spirit"><i></i></div></div></div>
       <div class="objective"><span class="eyebrow">CURRENT OATH</span><strong id="objective-text">Follow the ridge north</strong></div>
       <div class="weapon-status"><span>ᚦ</span><div><b>FROSTBITE</b><small>HAND-HEWN HATCHET</small></div></div>
     </section>
+    <div id="boss-status" class="boss-status hidden" aria-live="polite"><span id="boss-name">ASH-TROLL</span><div class="boss-bar"><i id="boss-fill"></i></div></div>
     <section id="story-card" class="story-card hidden" aria-live="polite">
       <div class="story-kicker">A TALE OF THE NINE WINDS</div><h1 id="story-title"></h1><p id="story-copy"></p>
       <button id="story-continue" class="primary-btn">CONTINUE <span>→</span></button>
     </section>
+    <section id="codex-screen" class="screen codex-screen hidden" aria-label="Creatures and wildlife field guide"><div class="codex-panel"><button id="codex-close" class="icon-btn codex-close" aria-label="Close field guide">×</button><div class="story-kicker">FIELD GUIDE · THE NORTH</div><h2>BEASTS &amp; <em>OMENS</em></h2><p class="codex-intro">Not every creature in these woods is your enemy. Learn what hunts the old roads—and what still calls them home.</p><div class="codex-grid"><article><b>ASH-TROLL</b><span>Boss · Pale Glade</span><p>An elder of stone and pine-rot. Its club swing is slow, but the shockwave reaches far. Evade the tell, then strike.</p></article><article><b>HOLLOW WARDEN</b><span>Boss · Riven Span</span><p>A sentinel bound to a broken oath. It closes distance quickly and punishes a careless approach.</p></article><article><b>ASHBOUND</b><span>Hostile · The ridge</span><p>Draugr press in close while ashbound archers loose ember-bolts. Dodge the glow before it finds you.</p></article><article><b>FROST WARG</b><span>Hostile · The glade</span><p>A lean wolf twisted by the cold. It circles, then lunges. Keep your guard—and your footing.</p></article><article><b>RED-CREST RAVEN</b><span>Wildlife · Canopy</span><p>Scavengers of the old battlefield. They flee when steel is drawn; their cries carry a long way.</p></article><article><b>ASHEN HARE</b><span>Wildlife · Underbrush</span><p>Quick-footed and harmless. Look for a flash of pale fur among the ferns.</p></article><article><b>RIDGE DEER</b><span>Wildlife · Treeline</span><p>They watch from the snowline, then vanish into the pines if you come too near.</p></article></div><div class="controls-note">MOVE A / D · QUICK STRIKE J · HEAVY / THROW K · DODGE SPACE · INTERACT E</div></div></section>
     <section id="title-screen" class="screen title-screen">
       <div class="title-copy"><div class="overline"><span></span> A NORSE MYTHIC ACTION ADVENTURE <span></span></div><h1>ASHEN<br/><em>OATH</em></h1><p class="title-sub">THE LAST EMBER OF A DYNASTY</p><div class="title-rule"></div><p class="title-description">A mother. A daughter. A promise carried<br/>through a land that has forgotten mercy.</p>
         <button id="start-btn" class="primary-btn">BEGIN CHAPTER I <span>→</span></button><button id="resume-btn" class="text-btn hidden">CONTINUE JOURNEY</button>
